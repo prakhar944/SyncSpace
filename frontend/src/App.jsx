@@ -3,15 +3,12 @@ import {Toaster} from "react-hot-toast"
 import Home from "./components/Home/Home"
 import Login from "./components/Login/Login"
 import Signin from "./components/Signin/Signin"
-<<<<<<< HEAD
 import SyncSpace from "./components/Edit/Edit"
-=======
 import { userStore } from "./store/userStore"
 import { useEffect } from "react"
 import PageLoader from "./components/PageLoader"
 import Feature from "./components/Features/Feature"
 
->>>>>>> origin/main
 function App() {
   const { authUser, check, isCheckAuth } = userStore();
 

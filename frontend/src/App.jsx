@@ -6,6 +6,7 @@ import Signin from "./components/Signin/Signin"
 import { userStore } from "./store/userStore"
 import { useEffect } from "react"
 import PageLoader from "./components/PageLoader"
+import Feature from "./components/Features/Feature"
 
 function App() {
   const { authUser, check, isCheckAuth } = userStore();
@@ -21,6 +22,7 @@ function App() {
         <Route path="/" element={authUser ? <Home/> : <Navigate to={"/login"} />}/>
         <Route path="/login" element={!authUser ? <Login/> : <Navigate to={"/"} />}/>
         <Route path="/signin" element={!authUser ? <Signin/> : <Navigate to={"/"} />}/>
+        <Route path="/feature" element={!authUser ? <Feature/> : <Navigate to={"/"} />}/>
       </Routes>   
      
       <Toaster/>
